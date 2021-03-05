@@ -6,3 +6,8 @@
 * You will need to specify the address, gateway4, nameservers (search, addresses) and make sure you have the correct format
 ## Hostname
 * sudo hostnamectl set-hostname "Insert Hostname Here"
+## Adding a sudo user
+* adduser username
+* usermod -aG sudo username
+* If the user was made in the bin/sh make sure to change this. This will allow you to use arrow keys and other useful things
+* sudo chsh -s /bin/bash username
