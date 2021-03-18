@@ -4,6 +4,7 @@
 ## How to setup the network
 * [Good Link to Reference](https://ubuntu.com/server/docs/network-configuration)
 * You will need to specify the address, gateway4, nameservers (search, addresses) and make sure you have the correct format
+* sudo netplan apply
 ## Hostname
 * sudo hostnamectl set-hostname "Insert Hostname Here"
 ## Adding a sudo user
