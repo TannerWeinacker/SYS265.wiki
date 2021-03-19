@@ -1,3 +1,3 @@
 ## [[Installing Ansible on Linux]]
-## [[Installing Ansible on Windows]]
+## [[Ansible on Windows]]
 ## [[Useful ansible commands]]
