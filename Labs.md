@@ -6,3 +6,4 @@
 ## [[Docker]]
 ## [[Git/Script]]
 ## [[Ansible]]
+## [[Cockpit]]
