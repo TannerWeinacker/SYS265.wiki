@@ -1,0 +1,6 @@
+Change adapter settings for Ethernet0
+you will be changing
+addresshostname:fw01-yourfirstname
+domain:yourfirstname.local
+Primary DNS Server 8.8.8.8
+Uncheck block RFC1918 Private Networks (Step 4)
