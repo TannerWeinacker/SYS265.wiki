@@ -1,4 +1,4 @@
 ## [[Firewall]]
-## [[Firewall Windows]]
+## [[Windows]]
 ## [[AD-Core]]
 ## [[MGMT01]]
