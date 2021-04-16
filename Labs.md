@@ -7,3 +7,4 @@
 ## [[Git/Script]]
 ## [[Ansible]]
 ## [[Cockpit]]
+## [[Group Policy]]
