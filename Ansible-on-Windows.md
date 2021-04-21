@@ -10,4 +10,4 @@
 * For this you will be using the same controller that you have been using in the past
 * You will want to make a category for this in the inventory.txt and then put the host name under that
 ## Useful command
-* ansible windows -i inventory.txt -m win_ping -u tanner.weinacker-amd@tanner.local --ask-pass
+* ansible windows -i inventory.txt -m win_ping -u tanner.weinacker-adm@tanner.local --ask-pass
