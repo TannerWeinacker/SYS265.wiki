@@ -12,3 +12,5 @@
 * usermod -aG sudo username
 * If the user was made in the bin/sh make sure to change this. This will allow you to use arrow keys and other useful things
 * sudo chsh -s /bin/bash username
+## Ssh pub key loggin
+Take your public key from 
